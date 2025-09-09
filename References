@@ -1,0 +1,30 @@
+inheritance and base classes  
+→ Farrell (2020), chapter 10, pp. 400–420
+
+arrays and object storage  
+→ Farrell (2020), chapter 9, pp. 370–390
+
+loops (for, while) and control structures  
+→ Farrell (2018), chapter 5, pp. 180–200
+
+gui design with swing (JFrame, JLabel, JButton)  
+→ Farrell (2018), chapter 13, pp. 580–610
+
+event handling and listeners  
+→ Farrell (2018), chapter 13, pp. 615–630
+
+layout managers (borderlayout, gridlayout)  
+→ Farrell (2018), chapter 13, pp. 590–600
+
+input validation and exceptions  
+→ Farrell (2020), chapter 6, pp. 320–340
+
+progress bar and user feedback  
+→ Farrell (2020), chapter 14, pp. 660–670
+
+checkbox and dark mode toggle  
+→ Farrell (2020), chapter 14, pp. 675–685
+
+Farrell, J., 2018. Java Programming. 9th ed. Boston, MA: Cengage Learning.
+
+Farrell, J., 2020. Java Programming. 10th ed. Boston, MA: Cengage Learning.
